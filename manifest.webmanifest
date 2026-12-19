@@ -1,0 +1,15 @@
+{
+  "name": "Tocho: Los Yébenes",
+  "short_name": "Tocho",
+  "description": "Evacua Los Yébenes antes de que estalle el volcán de San Blas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0d0a14",
+  "theme_color": "#0d0a14",
+  "lang": "es",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
